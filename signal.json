@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-12-05T16:45:21.195559+03:30",
+  "generated_at_display": "2026-12-05 16:45 Iran",
+  "asset_dollar": {
+    "label": "Dollar / Tether",
+    "verdict": "HOLD",
+    "score": -0.117,
+    "confidence": 0.97,
+    "reason": "score -0.12",
+    "inputs_used": [
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "dxy",
+      "oil",
+      "brent",
+      "vix",
+      "spx",
+      "btc",
+      "iran_escalation",
+      "coin_trend",
+      "mesghal_trend"
+    ],
+    "inputs_total": 12
+  },
+  "asset_gold": {
+    "label": "Gold (ounce + 18k)",
+    "verdict": "HOLD",
+    "score": -0.033,
+    "confidence": 0.93,
+    "reason": "score -0.03",
+    "inputs_used": [
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "dxy",
+      "oil",
+      "brent",
+      "vix",
+      "spx",
+      "btc",
+      "iran_escalation",
+      "coin_trend",
+      "mesghal_trend"
+    ],
+    "inputs_total": 12
+  },
+  "asset_coin": {
+    "label": "Coin (Emami)",
+    "verdict": "BUY",
+    "score": 0.422,
+    "confidence": 1.0,
+    "reason": "score +0.42",
+    "inputs_used": [
+      "coin_trend",
+      "coin_premium",
+      "gold18_trend",
+      "mesghal_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix"
+    ],
+    "inputs_total": 9
+  },
+  "asset_meshgal": {
+    "label": "Mesghal",
+    "verdict": "BUY",
+    "score": 0.311,
+    "confidence": 1.0,
+    "reason": "score +0.31",
+    "inputs_used": [
+      "mesghal_trend",
+      "gold18_trend",
+      "coin_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix",
+      "dxy"
+    ],
+    "inputs_total": 9
+  },
+  "asset_gold18": {
+    "label": "Gold 18k (per gram)",
+    "verdict": "BUY",
+    "score": 0.286,
+    "confidence": 1.0,
+    "reason": "score +0.29",
+    "inputs_used": [
+      "gold18_trend",
+      "mesghal_trend",
+      "coin_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix",
+      "dxy"
+    ],
+    "inputs_total": 9
+  },
+  "raw": {
+    "usdt_toman": 300000.0,
+    "usd_free_toman": 294000.0,
+    "usdt_premium_pct": 2.04,
+    "gold_oz_usd": 3794.59,
+    "gold_20d_pct": -6.78,
+    "us10y": 5.016,
+    "dxy": 104.945,
+    "oil": 83.08,
+    "brent": 90.85,
+    "vix": 21.67,
+    "vix_20d_pct": -23.1,
+    "spx": 7297.07,
+    "btc": 41598.97,
+    "coin_emami_toman": 265980000.0,
+    "coin_emami_20d_pct": 5.694,
+    "coin_premium_pct": 21.57,
+    "coin_premium_20d_ago_pct": 7.22,
+    "mesghal_toman": 114495000.0,
+    "mesghal_20d_pct": 6.76,
+    "mesghal_premium_pct": -1.74,
+    "gold18_toman": 26352800.0,
+    "gold18_20d_pct": 6.443,
+    "gold18_premium_pct": -2.04,
+    "coin_bahar_toman": 259970000.0,
+    "melt_gold18_toman": 26900738.0,
+    "melt_coin_toman": 218783700.0,
+    "melt_meshgal_toman": 116521083.0,
+    "escalation_score": 1.0,
+    "headlines_scanned": 30
+  },
+  "headline_samples": [
+    "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+    "Iran says it targeted US military radar in Bahrain in retaliatory strike",
+    "Men accused of orchestrating Iran-linked antisemitic attacks in Sydney and Melbourne named and sanctioned",
+    "Vance stops short of endorsing Trump’s claim that Iran was close to nuclear weapon"
+  ],
+  "errors": []
+}
