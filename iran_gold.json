@@ -1,0 +1,58 @@
+{
+  "fetched_at": "2026-12-12T15:20:33.730583+03:30",
+  "instruments": {
+    "coin_emami": {
+      "symbol": "sekee",
+      "last": 262610000.0,
+      "last_date": "2026/12/10",
+      "chg_5d_pct": -0.099,
+      "chg_20d_pct": 4.625,
+      "chg_60d_pct": 1.402,
+      "ma20": 258078500.0,
+      "ma50": 259779400.0,
+      "above_ma20": true,
+      "above_ma50": true,
+      "n": 180
+    },
+    "coin_bahar": {
+      "symbol": "sekeb",
+      "last": 258030000.0,
+      "last_date": "2026/12/10",
+      "chg_5d_pct": 0.319,
+      "chg_20d_pct": 6.646,
+      "chg_60d_pct": 2.617,
+      "ma20": 249652500.0,
+      "ma50": 251155000.0,
+      "above_ma20": true,
+      "above_ma50": true,
+      "n": 180
+    },
+    "gold18": {
+      "symbol": "geram18",
+      "last": 26247300.0,
+      "last_date": "2026/12/10",
+      "chg_5d_pct": 0.845,
+      "chg_20d_pct": 6.844,
+      "chg_60d_pct": 3.744,
+      "ma20": 25217860.0,
+      "ma50": 25438038.0,
+      "above_ma20": true,
+      "above_ma50": true,
+      "n": 180
+    },
+    "mesghal": {
+      "symbol": "mesghal",
+      "last": 113695000.0,
+      "last_date": "2026/12/10",
+      "chg_5d_pct": 0.843,
+      "chg_20d_pct": 6.661,
+      "chg_60d_pct": 3.741,
+      "ma20": 109539350.0,
+      "ma50": 110453940.0,
+      "above_ma20": true,
+      "above_ma50": true,
+      "n": 180
+    }
+  },
+  "errors": []
+}

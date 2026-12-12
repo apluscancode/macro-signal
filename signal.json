@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-12-12T15:20:55.647975+03:30",
+  "generated_at_display": "2026-12-12 15:20 Iran",
+  "asset_dollar": {
+    "label": "Dollar / Tether",
+    "verdict": "HOLD",
+    "score": 0.103,
+    "confidence": 0.97,
+    "reason": "score +0.10",
+    "inputs_used": [
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "dxy",
+      "oil",
+      "brent",
+      "vix",
+      "spx",
+      "btc",
+      "iran_escalation",
+      "coin_trend",
+      "mesghal_trend"
+    ],
+    "inputs_total": 12
+  },
+  "asset_gold": {
+    "label": "Gold (ounce + 18k)",
+    "verdict": "HOLD",
+    "score": 0.104,
+    "confidence": 0.93,
+    "reason": "score +0.10",
+    "inputs_used": [
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "dxy",
+      "oil",
+      "brent",
+      "vix",
+      "spx",
+      "btc",
+      "iran_escalation",
+      "coin_trend",
+      "mesghal_trend"
+    ],
+    "inputs_total": 12
+  },
+  "asset_coin": {
+    "label": "Coin (Emami)",
+    "verdict": "BUY",
+    "score": 0.455,
+    "confidence": 1.0,
+    "reason": "score +0.46",
+    "inputs_used": [
+      "coin_trend",
+      "coin_premium",
+      "gold18_trend",
+      "mesghal_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix"
+    ],
+    "inputs_total": 9
+  },
+  "asset_meshgal": {
+    "label": "Mesghal",
+    "verdict": "BUY",
+    "score": 0.348,
+    "confidence": 1.0,
+    "reason": "score +0.35",
+    "inputs_used": [
+      "mesghal_trend",
+      "gold18_trend",
+      "coin_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix",
+      "dxy"
+    ],
+    "inputs_total": 9
+  },
+  "asset_gold18": {
+    "label": "Gold 18k (per gram)",
+    "verdict": "BUY",
+    "score": 0.322,
+    "confidence": 1.0,
+    "reason": "score +0.32",
+    "inputs_used": [
+      "gold18_trend",
+      "mesghal_trend",
+      "coin_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix",
+      "dxy"
+    ],
+    "inputs_total": 9
+  },
+  "raw": {
+    "usdt_toman": 292974.0,
+    "usd_free_toman": 287780.0,
+    "usdt_premium_pct": 1.8,
+    "gold_oz_usd": 3732.055,
+    "gold_20d_pct": -3.93,
+    "us10y": 4.895,
+    "dxy": 105.493,
+    "oil": 76.96,
+    "brent": 84.5,
+    "vix": 23.25,
+    "vix_20d_pct": 24.33,
+    "spx": 7066.17,
+    "btc": 47720.88,
+    "coin_emami_toman": 262610000.0,
+    "coin_emami_20d_pct": 4.625,
+    "coin_premium_pct": 24.68,
+    "coin_premium_20d_ago_pct": 14.49,
+    "mesghal_toman": 113695000.0,
+    "mesghal_20d_pct": 6.661,
+    "mesghal_premium_pct": 1.35,
+    "gold18_toman": 26247300.0,
+    "gold18_20d_pct": 6.844,
+    "gold18_premium_pct": 1.35,
+    "coin_bahar_toman": 258030000.0,
+    "melt_gold18_toman": 25897667.0,
+    "melt_coin_toman": 210625727.0,
+    "melt_meshgal_toman": 112176263.0,
+    "escalation_score": 1.0,
+    "headlines_scanned": 27
+  },
+  "headline_samples": [
+    "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+    "Men accused of orchestrating Iran-linked antisemitic attacks in Sydney and Melbourne named and sanctioned",
+    "Iran in public shutdown over flu outbreak and gas shortages",
+    "Inside Saudi Arabia, Houthi attacks test kingdom's image of security"
+  ],
+  "errors": []
+}
