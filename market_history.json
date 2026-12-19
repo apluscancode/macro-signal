@@ -1,0 +1,110 @@
+{
+  "source": "tradingview",
+  "fetched_at": "2026-12-19T13:09:37.100Z",
+  "series": {
+    "gold": {
+      "last": 3657.895,
+      "chg_5d_pct": -1.987,
+      "chg_20d_pct": 3.383,
+      "chg_60d_pct": -14.634,
+      "ma20": 3679.513,
+      "ma50": 3868.9084,
+      "above_ma20": false,
+      "above_ma50": false,
+      "n": 120,
+      "symbol": "OANDA:XAUUSD",
+      "label": "Gold spot (OANDA)"
+    },
+    "silver": {
+      "last": 42.896,
+      "chg_5d_pct": -2.15,
+      "chg_20d_pct": 3.968,
+      "chg_60d_pct": -33.296,
+      "ma20": 43.5768,
+      "ma50": 48.8346,
+      "above_ma20": false,
+      "above_ma50": false,
+      "n": 120,
+      "symbol": "OANDA:XAGUSD",
+      "label": "Silver spot (OANDA)"
+    },
+    "dxy": {
+      "last": 106.441,
+      "chg_5d_pct": 0.899,
+      "chg_20d_pct": 2.505,
+      "chg_60d_pct": 5.352,
+      "ma20": 104.9829,
+      "ma50": 103.4197,
+      "above_ma20": true,
+      "above_ma50": true,
+      "n": 120,
+      "symbol": "TVC:DXY",
+      "label": "Dollar index (TVC)"
+    },
+    "oil": {
+      "last": 81.04,
+      "chg_5d_pct": 5.301,
+      "chg_20d_pct": -2.538,
+      "chg_60d_pct": -14.488,
+      "ma20": 81.7355,
+      "ma50": 88.9402,
+      "above_ma20": false,
+      "above_ma50": false,
+      "n": 120,
+      "symbol": "TVC:USOIL",
+      "label": "WTI crude (TVC)"
+    },
+    "brent": {
+      "last": 90.59,
+      "chg_5d_pct": 7.207,
+      "chg_20d_pct": -2.149,
+      "chg_60d_pct": -7.192,
+      "ma20": 89.728,
+      "ma50": 97.4826,
+      "above_ma20": true,
+      "above_ma50": false,
+      "n": 120,
+      "symbol": "TVC:UKOIL",
+      "label": "Brent crude (TVC)"
+    },
+    "vix": {
+      "last": 17.39,
+      "chg_5d_pct": -25.204,
+      "chg_20d_pct": -38.854,
+      "chg_60d_pct": 10.976,
+      "ma20": 23.3775,
+      "ma50": 21.1038,
+      "above_ma20": false,
+      "above_ma50": false,
+      "n": 120,
+      "symbol": "CBOE:VIX",
+      "label": "VIX (CBOE)"
+    },
+    "spx": {
+      "last": 7301.33,
+      "chg_5d_pct": 3.328,
+      "chg_20d_pct": 1.749,
+      "chg_60d_pct": -5.228,
+      "ma20": 7194.132,
+      "ma50": 7439.0226,
+      "above_ma20": true,
+      "above_ma50": false,
+      "n": 120,
+      "symbol": "SP:SPX",
+      "label": "S&P 500 (SP)"
+    },
+    "btc": {
+      "last": 47285,
+      "chg_5d_pct": 3.377,
+      "chg_20d_pct": -21.209,
+      "chg_60d_pct": -43.049,
+      "ma20": 48617.9015,
+      "ma50": 60298.8956,
+      "above_ma20": false,
+      "above_ma50": false,
+      "n": 120,
+      "symbol": "BINANCE:BTCUSDT",
+      "label": "Bitcoin (Binance)"
+    }
+  }
+}

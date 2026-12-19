@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-12-19T16:40:10.362258+03:30",
+  "generated_at_display": "2026-12-19 16:40 Iran",
+  "asset_dollar": {
+    "label": "Dollar / Tether",
+    "verdict": "HOLD",
+    "score": 0.069,
+    "confidence": 0.97,
+    "reason": "score +0.07",
+    "inputs_used": [
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "dxy",
+      "oil",
+      "brent",
+      "vix",
+      "spx",
+      "btc",
+      "iran_escalation",
+      "coin_trend",
+      "mesghal_trend"
+    ],
+    "inputs_total": 12
+  },
+  "asset_gold": {
+    "label": "Gold (ounce + 18k)",
+    "verdict": "HOLD",
+    "score": -0.059,
+    "confidence": 0.93,
+    "reason": "score -0.06",
+    "inputs_used": [
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "dxy",
+      "oil",
+      "brent",
+      "vix",
+      "spx",
+      "btc",
+      "iran_escalation",
+      "coin_trend",
+      "mesghal_trend"
+    ],
+    "inputs_total": 12
+  },
+  "asset_coin": {
+    "label": "Coin (Emami)",
+    "verdict": "SELL",
+    "score": -0.196,
+    "confidence": 1.0,
+    "reason": "score -0.20",
+    "inputs_used": [
+      "coin_trend",
+      "coin_premium",
+      "gold18_trend",
+      "mesghal_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix"
+    ],
+    "inputs_total": 9
+  },
+  "asset_meshgal": {
+    "label": "Mesghal",
+    "verdict": "HOLD",
+    "score": -0.101,
+    "confidence": 1.0,
+    "reason": "score -0.10",
+    "inputs_used": [
+      "mesghal_trend",
+      "gold18_trend",
+      "coin_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix",
+      "dxy"
+    ],
+    "inputs_total": 9
+  },
+  "asset_gold18": {
+    "label": "Gold 18k (per gram)",
+    "verdict": "HOLD",
+    "score": -0.106,
+    "confidence": 1.0,
+    "reason": "score -0.11",
+    "inputs_used": [
+      "gold18_trend",
+      "mesghal_trend",
+      "coin_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix",
+      "dxy"
+    ],
+    "inputs_total": 9
+  },
+  "raw": {
+    "usdt_toman": 291980.0,
+    "usd_free_toman": 287500.0,
+    "usdt_premium_pct": 1.56,
+    "gold_oz_usd": 3657.895,
+    "gold_20d_pct": 3.38,
+    "us10y": 4.985,
+    "dxy": 106.441,
+    "oil": 81.04,
+    "brent": 90.59,
+    "vix": 17.39,
+    "vix_20d_pct": -38.85,
+    "spx": 7301.33,
+    "btc": 47284.91,
+    "coin_emami_toman": 253580000.0,
+    "coin_emami_20d_pct": 0.791,
+    "coin_premium_pct": 22.95,
+    "coin_premium_20d_ago_pct": 26.12,
+    "mesghal_toman": 108495000.0,
+    "mesghal_20d_pct": 3.977,
+    "mesghal_premium_pct": -1.22,
+    "gold18_toman": 25046200.0,
+    "gold18_20d_pct": 3.977,
+    "gold18_premium_pct": -1.23,
+    "coin_bahar_toman": 247960000.0,
+    "melt_gold18_toman": 25358355.0,
+    "melt_coin_toman": 206239505.0,
+    "melt_meshgal_toman": 109840224.0,
+    "escalation_score": 0.765,
+    "headlines_scanned": 26
+  },
+  "headline_samples": [
+    "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
+    "Miliband warns US against renewing hostilities against Iran",
+    "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+    "Healey orders petrol retailers making extra profits due to Iran war to drop prices"
+  ],
+  "errors": []
+}
