@@ -1,0 +1,145 @@
+{
+  "generated_at": "2027-01-02T17:32:14.818712+03:30",
+  "generated_at_display": "2027-01-02 17:32 Iran",
+  "asset_dollar": {
+    "label": "Dollar / Tether",
+    "verdict": "BUY",
+    "score": 0.185,
+    "confidence": 0.97,
+    "reason": "score +0.19",
+    "inputs_used": [
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "dxy",
+      "oil",
+      "brent",
+      "vix",
+      "spx",
+      "btc",
+      "iran_escalation",
+      "coin_trend",
+      "mesghal_trend"
+    ],
+    "inputs_total": 12
+  },
+  "asset_gold": {
+    "label": "Gold (ounce + 18k)",
+    "verdict": "HOLD",
+    "score": 0.068,
+    "confidence": 0.93,
+    "reason": "score +0.07",
+    "inputs_used": [
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "dxy",
+      "oil",
+      "brent",
+      "vix",
+      "spx",
+      "btc",
+      "iran_escalation",
+      "coin_trend",
+      "mesghal_trend"
+    ],
+    "inputs_total": 12
+  },
+  "asset_coin": {
+    "label": "Coin (Emami)",
+    "verdict": "BUY",
+    "score": 0.256,
+    "confidence": 1.0,
+    "reason": "score +0.26",
+    "inputs_used": [
+      "coin_trend",
+      "coin_premium",
+      "gold18_trend",
+      "mesghal_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix"
+    ],
+    "inputs_total": 9
+  },
+  "asset_meshgal": {
+    "label": "Mesghal",
+    "verdict": "BUY",
+    "score": 0.268,
+    "confidence": 1.0,
+    "reason": "score +0.27",
+    "inputs_used": [
+      "mesghal_trend",
+      "gold18_trend",
+      "coin_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix",
+      "dxy"
+    ],
+    "inputs_total": 9
+  },
+  "asset_gold18": {
+    "label": "Gold 18k (per gram)",
+    "verdict": "BUY",
+    "score": 0.236,
+    "confidence": 1.0,
+    "reason": "score +0.24",
+    "inputs_used": [
+      "gold18_trend",
+      "mesghal_trend",
+      "coin_trend",
+      "usdt_wedge",
+      "us10y",
+      "gold_trend",
+      "iran_escalation",
+      "vix",
+      "dxy"
+    ],
+    "inputs_total": 9
+  },
+  "raw": {
+    "usdt_toman": null,
+    "usd_free_toman": 293000.0,
+    "usdt_premium_pct": 2.8,
+    "gold_oz_usd": 3578.07,
+    "gold_20d_pct": -2.26,
+    "us10y": 5.2,
+    "dxy": 107.445,
+    "oil": 80.65,
+    "brent": 90.14,
+    "vix": 17.69,
+    "vix_20d_pct": -3.75,
+    "spx": 7265.61,
+    "btc": 46944.28,
+    "coin_emami_toman": 255640000.0,
+    "coin_emami_20d_pct": -2.379,
+    "coin_premium_pct": 24.34,
+    "coin_premium_20d_ago_pct": 24.49,
+    "mesghal_toman": 109445000.0,
+    "mesghal_20d_pct": -2.841,
+    "mesghal_premium_pct": -0.05,
+    "gold18_toman": 25259200.0,
+    "gold18_20d_pct": -2.865,
+    "gold18_premium_pct": -0.08,
+    "coin_bahar_toman": 249600000.0,
+    "melt_gold18_toman": 25279499.0,
+    "melt_coin_toman": 205598162.0,
+    "melt_meshgal_toman": 109498653.0,
+    "escalation_score": 1.0,
+    "headlines_scanned": 55
+  },
+  "headline_samples": [
+    "US-Israeli airstrikes provoke missile attacks by Iran on multiple targets",
+    "Explosions seen around Iran as US and Israel launch airstrikes – video",
+    "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+    "US and Israel launch airstrikes against Iran as Trump reignites conflict"
+  ],
+  "errors": [
+    "wallex: URLError: <urlopen error timed out>"
+  ]
+}

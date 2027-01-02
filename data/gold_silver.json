@@ -1,0 +1,25 @@
+{
+  "fetched_at": "2027-01-02T14:01:37.265Z",
+  "source": "tradingview",
+  "gold": {
+    "last": 3578.07,
+    "chg_5d_pct": -1.312,
+    "ma20": 3671.0378,
+    "n": 30,
+    "symbol": "OANDA:XAUUSD",
+    "label": "اونس طلا"
+  },
+  "silver": {
+    "last": 42.272,
+    "chg_5d_pct": 0.404,
+    "ma20": 43.2212,
+    "n": 30,
+    "symbol": "OANDA:XAGUSD",
+    "label": "اونس نقره"
+  },
+  "ratio": 84.644,
+  "signal": "SELL GOLD / BUY SILVER",
+  "signal_fa": "فروش طلا / خرید نقره",
+  "zone": "overvalued",
+  "advice": "نسبت طلا به نقره بالای ۷۰ است — طلا بیش‌ازحد گران شده. تبدیل طلا به نقره"
+}
